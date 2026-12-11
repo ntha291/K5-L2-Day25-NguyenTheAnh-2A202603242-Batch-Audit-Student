@@ -17,9 +17,11 @@ import argparse
 import getpass
 import hashlib
 import hmac
+import inspect
 import io
 import os
 from pathlib import Path
+from pathlib import PurePosixPath
 import secrets
 import sys
 import tarfile
@@ -72,10 +74,18 @@ def unlock(archive: Path, out: Path, password: str) -> list[str]:
         raise ValueError(f"{out} đã có {' '.join(existing)}. Xoá hoặc đổi tên trước khi mở lại.")
     with tarfile.open(fileobj=io.BytesIO(_xor(blob[head:-32], enc_key, nonce)), mode="r") as tar:
         members = tar.getmembers()
-        if any(m.name.split("/")[0] not in LOTS for m in members):
-            raise ValueError("gói có đường dẫn lạ, dừng lại")
+        for member in members:
+            path = PurePosixPath(member.name)
+            unsafe_path = (not path.parts or path.is_absolute() or "\\" in member.name
+                           or ":" in member.name or ".." in path.parts or path.parts[0] not in LOTS)
+            if (unsafe_path
+                    or not (member.isdir() or member.isfile())):
+                raise ValueError("gói có đường dẫn hoặc loại tệp lạ, dừng lại")
         out.mkdir(parents=True, exist_ok=True)
-        tar.extractall(out, filter="data")
+        if "filter" in inspect.signature(tar.extractall).parameters:
+            tar.extractall(out, filter="data")
+        else:
+            tar.extractall(out)
     return [lot for lot in LOTS if (out / lot).is_dir()]
 
 

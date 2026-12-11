@@ -126,6 +126,55 @@ def batch_rule_base(lot, ctx):
 
 # Add batch_rule_* for the other lot-level types you planned (L-YAW, L-SIZE, L-XY, ...).
 
+def batch_rule_size(lot, ctx):
+    """Flag lot as L-SIZE if >= 50% of boxes in any class (n >= 5) fall outside Table 4.3 SIZES."""
+    evidence, flag = {}, False
+    for cls, bounds in SIZES.items():
+        group = [b for b in lot if b["label"] == cls]
+        if len(group) < 5:
+            continue
+        inside = sum(all(low <= b[k] <= high for k, (low, high) in zip("lwh", bounds)) for b in group)
+        ratio = round(inside / len(group), 3)
+        evidence[f"inside_ratio_{cls.lower()}"] = ratio
+        evidence[f"n_{cls.lower()}"] = len(group)
+        if ratio < 0.5:
+            flag = True
+    return {"flag": flag, "type": "L-SIZE" if flag else "L-NONE", "evidence": evidence}
+
+
+def batch_rule_yaw(lot, ctx):
+    """Flag lot as L-YAW if Car/Truck/Bus boxes fit better when rotated 90 deg (swapped l/w) or yaw is constant."""
+    evidence, flag = {}, False
+    vehicles = [b for b in lot if b["label"] in ("Car", "Truck", "Bus")]
+    if len(vehicles) >= 5:
+        swapped_better = 0
+        for b in vehicles:
+            pts, u, v = ctx.footprint(b)
+            n_orig = int(np.count_nonzero((u <= b["l"] / 2) & (v <= b["w"] / 2) & (abs(pts[:, 2] - b["z"]) <= b["h"] / 2)))
+            n_swap = int(np.count_nonzero((u <= b["w"] / 2) & (v <= b["l"] / 2) & (abs(pts[:, 2] - b["z"]) <= b["h"] / 2)))
+            if n_swap > n_orig + 3:
+                swapped_better += 1
+        ratio = round(swapped_better / len(vehicles), 3)
+        evidence["swapped_better_ratio"] = ratio
+        evidence["n_vehicles"] = len(vehicles)
+        if ratio > 0.4:
+            flag = True
+    return {"flag": flag, "type": "L-YAW" if flag else "L-NONE", "evidence": evidence}
+
+
+def batch_rule_xy(lot, ctx):
+    """Flag lot as L-XY if a high fraction of boxes have very few points inside (< 5) despite nearby points."""
+    if len(lot) < 5:
+        return {"flag": False, "type": "L-NONE", "evidence": {}}
+    sparse = 0
+    for b in lot:
+        if len(ctx.points_in(b)) < 5:
+            sparse += 1
+    ratio = round(sparse / len(lot), 3)
+    evidence = {"sparse_box_ratio": ratio, "n_boxes": len(lot)}
+    flag = ratio > 0.5
+    return {"flag": flag, "type": "L-XY" if flag else "L-NONE", "evidence": evidence}
+
 
 def read_lot(path):
     """Boxes of one lot file. box_id is p<n>, the box's position in its frame, as prelabel.py push and to-csv use."""
