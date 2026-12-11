@@ -1,3 +1,4 @@
 lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
 lo2,s01f05,p3,Cyclist,2,P2,Y,E2,,box,N,"CVAT job 64; 23 points; base-ground delta 0.759 m; returns project to roadside vegetation in cam08/cam09; no edit"
+lo2,s01f05,p5,Cyclist,2,P2,Y,E3,,box,N,"CVAT job 64; 12 points; height 1.174 m; base-ground delta 1.144 m; cam01/cam03/cam07 inconclusive at hedge; no edit"
 lo1,s01f29,p7,Cyclist,2,P2,Y,E2,,box,N,"CVAT job 63; 95 points; base-ground delta 0.690 m; camera projection is consistent with cyclist on raised roadside; no edit"
