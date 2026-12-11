@@ -11,7 +11,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| | Nguyễn Thế Anh (nhóm trưởng) | P1 | Điều phối; kế hoạch và ngân sách; tổng hợp bằng chứng, quyết định cuối; nhắc giờ và chuẩn bị slide |
+| | Nguyễn Quốc Hưng | P2 | Phụ trách `src/batch_checks.py`, chạy báo cáo trước/sau sửa và ghi chú script |
+| | Đàm Trần Minh Quang | P3 | Nhật ký audit/sửa, theo dõi ngân sách; báo cáo lỗi model và ít nhất 3 phiếu lỗi |
+| | Nguyễn Hoàng Nhân | P4 | Phụ trách QC, phân công lượt kiểm, hoàn thiện `qc.csv` và phối hợp đối chiếu quyết định |
 
 ## Chia vòng
 
@@ -41,10 +44,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | Vai trò | Thành viên |
 | --- | --- |
-| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
-| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | |
-| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
+| Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | Nguyễn Thế Anh (P1) |
+| Phụ trách script: `batch_checks.py`, `fix_lot.py` | Nguyễn Quốc Hưng (P2) |
+| Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | Đàm Trần Minh Quang (P3) |
+| Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | Nguyễn Hoàng Nhân (P4) |
+| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | Không áp dụng (nhóm 4 người; P1 kiêm điều phối và slide) |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
