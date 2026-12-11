@@ -1,0 +1,2 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo2,s01f05,p3,Cyclist,2,P2,Y,E2,,box,N,"CVAT job 64; 23 points; base-ground delta 0.759 m; no edit pending visual confirmation"
