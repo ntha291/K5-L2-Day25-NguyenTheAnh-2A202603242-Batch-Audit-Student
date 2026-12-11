@@ -11,10 +11,10 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| | Nguyễn Thế Anh (nhóm trưởng) | P1 | Điều phối; kế hoạch và ngân sách; tổng hợp bằng chứng, quyết định cuối; nhắc giờ và chuẩn bị slide |
-| | Nguyễn Quốc Hưng | P2 | Phụ trách `src/batch_checks.py`, chạy báo cáo trước/sau sửa và ghi chú script |
-| | Đàm Trần Minh Quang | P3 | Nhật ký audit/sửa, theo dõi ngân sách; báo cáo lỗi model và ít nhất 3 phiếu lỗi |
-| | Nguyễn Hoàng Nhân | P4 | Phụ trách QC, phân công lượt kiểm, hoàn thiện `qc.csv` và phối hợp đối chiếu quyết định |
+| | Nguyễn Thế Anh (nhóm trưởng) | P1 | Điều phối; kế hoạch & ngân sách (`audit_plan.md`); tổng hợp bằng chứng, quyết định cuối; nhắc giờ & slide. T4: V1 đọc báo cáo `lo1, lo2` · V2 mở box & sửa `lo6` · V3 xác minh `lo5` |
+| | Nguyễn Quốc Hưng | P2 | Phụ trách `src/batch_checks.py`, `fix_lot.py`, chạy báo cáo trước/sau sửa và `script_note.md`. T4: V1 đọc báo cáo `lo3, lo4` · V2 mở box & sửa `lo1, lo2` · V3 xác minh `lo6` |
+| | Đàm Trần Minh Quang | P3 | Nhật ký mở box/sửa (`audit_log.csv`, `fix_log.csv`), theo dõi ngân sách 40 lượt; `model_defect_report.md` và ≥ 3 phiếu lỗi. T4: V1 đọc báo cáo `lo5` · V2 mở box & sửa `lo3, lo4` · V3 xác minh `lo1, lo2` |
+| | Nguyễn Hoàng Nhân | P4 | Phụ trách QC (≥ 60 box), phân công lượt kiểm, hoàn thiện `qc.csv`, `decision.md` và đối chiếu quyết định. T4: V1 đọc báo cáo `lo6` · V2 mở box & sửa `lo5` · V3 xác minh `lo3, lo4` |
 
 ## Chia vòng
 
@@ -26,9 +26,9 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | 2 · Mở box và sửa | lo5, lo6 | lo1, lo2 | lo3, lo4 |
 | 3 · Xác minh sau sửa | lo3, lo4 | lo5, lo6 | lo1, lo2 |
 
-**Nhóm 4 người**
+**Nhóm 4 người (áp dụng cho nhóm 36)**
 
-| Vòng | P1 | P2 | P3 | P4 |
+| Vòng | P1 (Nguyễn Thế Anh) | P2 (Nguyễn Quốc Hưng) | P3 (Đàm Trần Minh Quang) | P4 (Nguyễn Hoàng Nhân) |
 | --- | --- | --- | --- | --- |
 | 1 · Đọc báo cáo script | lo1, lo2 | lo3, lo4 | lo5 | lo6 |
 | 2 · Mở box và sửa | lo6 | lo1, lo2 | lo3, lo4 | lo5 |
