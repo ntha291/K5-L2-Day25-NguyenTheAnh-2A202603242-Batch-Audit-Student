@@ -143,7 +143,7 @@ def batch_rule_size(lot, ctx):
 
 
 def batch_rule_yaw(lot, ctx):
-    """Flag lot as L-YAW if Car/Truck/Bus boxes fit better when rotated 90 deg (swapped l/w) or yaw is constant."""
+    """Flag lot-level yaw signals from swapped vehicle footprints or reversed cyclist headings."""
     evidence, flag = {}, False
     vehicles = [b for b in lot if b["label"] in ("Car", "Truck", "Bus")]
     if len(vehicles) >= 5:
@@ -158,6 +158,24 @@ def batch_rule_yaw(lot, ctx):
         evidence["swapped_better_ratio"] = ratio
         evidence["n_vehicles"] = len(vehicles)
         if ratio > 0.4:
+            flag = True
+    cyclists = [b for b in lot if b["label"] == "Cyclist"]
+    reversed_headings = 0
+    compared = 0
+    for bike in cyclists:
+        cars = [other for other in ctx.neighbors(bike, 8.0) if other["label"] == "Car"]
+        if not cars:
+            continue
+        car = min(cars, key=lambda other: math.hypot(other["x"] - bike["x"], other["y"] - bike["y"]))
+        difference = abs((bike["yaw"] - car["yaw"] + math.pi) % math.tau - math.pi)
+        compared += 1
+        reversed_headings += difference > math.radians(135)
+    if compared:
+        ratio = round(reversed_headings / compared, 3)
+        evidence["cyclist_reverse_ratio"] = ratio
+        evidence["n_cyclist_car_pairs"] = compared
+        evidence["n_cyclist_reverse"] = reversed_headings
+        if compared >= 5 and ratio > 0.4:
             flag = True
     return {"flag": flag, "type": "L-YAW" if flag else "L-NONE", "evidence": evidence}
 

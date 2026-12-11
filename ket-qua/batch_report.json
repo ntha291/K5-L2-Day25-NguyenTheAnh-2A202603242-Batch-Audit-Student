@@ -37,6 +37,19 @@
     "rule": "batch_rule_base"
   },
   {
+    "lot": "lo3",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "swapped_better_ratio": 0.029,
+      "n_vehicles": 138,
+      "cyclist_reverse_ratio": 0.412,
+      "n_cyclist_car_pairs": 17,
+      "n_cyclist_reverse": 7
+    },
+    "rule": "batch_rule_yaw"
+  },
+  {
     "lot": "lo4",
     "flag": true,
     "type": "L-Z",

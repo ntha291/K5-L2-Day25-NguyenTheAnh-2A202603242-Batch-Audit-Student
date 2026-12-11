@@ -1,0 +1,2 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo6,all frames,all,manual CVAT correction,"123 deleted; 60 edited; 16 added","P2 reports boxes mispositioned and wrong heading; deletions confirmed intentional",192,"192 boxes; pre-fix L-Z and L-SIZE; correction cost from scratch 85","89 saved boxes (85 within 50 m); correction cost 82.9; 2.5% saved; no lo6 lot-level flag",
