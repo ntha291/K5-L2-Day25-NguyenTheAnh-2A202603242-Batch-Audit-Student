@@ -12,7 +12,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
 | | Nguyễn Thế Anh (nhóm trưởng) | P1 | Điều phối; kế hoạch và ngân sách; tổng hợp bằng chứng, quyết định cuối; nhắc giờ và chuẩn bị slide |
-| | Nguyễn Quốc Hưng | P2 | Phụ trách `src/batch_checks.py`, chạy báo cáo trước/sau sửa và ghi chú script |
+| 2A202604038 | Nguyễn Quốc Hưng | P2 | Phụ trách `src/batch_checks.py`, chạy báo cáo trước/sau sửa và ghi chú script |
 | | Đàm Trần Minh Quang | P3 | Nhật ký audit/sửa, theo dõi ngân sách; báo cáo lỗi model và ít nhất 3 phiếu lỗi |
 | | Nguyễn Hoàng Nhân | P4 | Phụ trách QC, phân công lượt kiểm, hoàn thiện `qc.csv` và phối hợp đối chiếu quyết định |
 
