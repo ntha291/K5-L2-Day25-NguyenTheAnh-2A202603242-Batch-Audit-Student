@@ -14,7 +14,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | | Nguyễn Thế Anh (nhóm trưởng) | P1 | Điều phối; kế hoạch & ngân sách (`audit_plan.md`); tổng hợp bằng chứng, quyết định cuối; nhắc giờ & slide. T4: V1 đọc báo cáo `lo1, lo2` · V2 mở box & sửa `lo6` · V3 xác minh `lo5` |
 | 2A202604038 | Nguyễn Quốc Hưng | P2 | Phụ trách `src/batch_checks.py`, `fix_lot.py`, chạy báo cáo trước/sau sửa và `script_note.md`. T4: V1 đọc báo cáo `lo3, lo4` · V2 mở box & sửa `lo1, lo2` · V3 xác minh `lo6` |
 | | Đàm Trần Minh Quang | P3 | Nhật ký mở box/sửa (`audit_log.csv`, `fix_log.csv`), theo dõi ngân sách 40 lượt; `model_defect_report.md` và ≥ 3 phiếu lỗi. T4: V1 đọc báo cáo `lo5` · V2 mở box & sửa `lo3, lo4` · V3 xác minh `lo1, lo2` |
-| | Nguyễn Hoàng Nhân | P4 | Phụ trách QC (≥ 60 box), phân công lượt kiểm, hoàn thiện `qc.csv`, `decision.md` và đối chiếu quyết định. T4: V1 đọc báo cáo `lo6` · V2 mở box & sửa `lo5` · V3 xác minh `lo3, lo4` |
+| 2A202603246 | Nguyễn Hoàng Nhân | P4 | Phụ trách QC (≥ 60 box), phân công lượt kiểm, hoàn thiện `qc.csv`, `decision.md` và đối chiếu quyết định. T4: V1 đọc báo cáo `lo6` · V2 mở box & sửa `lo5` · V3 xác minh `lo3, lo4` |
 
 ## Chia vòng
 
