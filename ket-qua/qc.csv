@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p4,Car,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,E2,nhe,pts=83; dist=34.1m; lwh=3.80x1.75x1.64m; base-gz=-0.31m
+lo1,s01f59,p6,Cyclist,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=30; dist=32.5m; lwh=1.89x0.68x1.79m
+lo1,s01f59,p15,Car,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=74; dist=22.6m; lwh=4.18x1.75x1.49m; base-gz=+0.01m
+lo1,s03f21,p2,Car,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=270; dist=20.7m; lwh=4.05x1.87x1.49m; base-gz=+0.12m
+lo1,s03f21,p19,Pedestrian,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=42; dist=33.4m; lwh=0.88x0.74x1.81m; base-gz=+0.26m
+lo1,s03f49,p11,Car,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=729; dist=14.9m; lwh=4.04x1.96x1.57m; base-gz=+0.01m
+lo1,s04f15,p6,Car,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=593; dist=18.0m; lwh=4.46x1.85x1.79m; base-gz=+0.07m
+lo1,s04f15,p11,Car,f897ba7757a0f86cea48e24daf5e4897c286c83c54d57dfd686ad35cfaea7b8c,P2,OK,,pts=161; dist=27.4m; lwh=4.09x2.19x1.53m; base-gz=+0.03m
+lo2,s01f44,p3,Cyclist,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=43; dist=23.7m; lwh=1.87x0.66x1.59m; base-gz=-0.09m
+lo2,s01f44,p5,Car,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=57; dist=29.8m; lwh=4.39x1.98x1.48m
+lo2,s01f44,p9,Car,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=532; dist=13.5m; lwh=4.35x1.77x1.55m; base-gz=+0.11m
+lo2,s01f44,p13,Truck,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=135; dist=35.2m; lwh=4.94x1.93x2.38m
+lo2,s01f44,p18,Cyclist,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=166; dist=15.8m; lwh=1.67x0.86x1.81m; base-gz=+0.05m
+lo2,s02f22,p9,Car,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,E2,nhe,pts=47; dist=39.2m; lwh=4.44x1.91x1.56m; base-gz=+0.45m
+lo2,s04f12,p16,Car,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=1656; dist=9.4m; lwh=4.35x1.93x1.68m; base-gz=+0.08m
+lo2,s05f28,p6,Cyclist,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=56; dist=32.7m; lwh=2.20x0.97x1.82m; base-gz=+0.01m
+lo2,s05f28,p9,Cyclist,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=103; dist=15.1m; lwh=2.00x0.55x1.45m; base-gz=-0.15m
+lo2,s05f28,p12,Car,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,E2,chinh,pts=51; dist=16.7m; lwh=4.57x1.87x1.58m; base-gz=-0.78m
+lo2,s05f28,p22,Cyclist,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=49; dist=46.9m; lwh=1.85x0.85x1.80m; base-gz=+0.08m
+lo2,s05f28,p32,Truck,48a20aead58fe6ce6aef7b7ce9fa0137088dbc6751ad4dedeeaad78773b9fbc5,P2,OK,,pts=71; dist=27.8m; lwh=7.37x2.40x2.77m; base-gz=+0.01m
+lo3,s03f14,p8,Cyclist,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=51; dist=27.1m; lwh=1.78x0.71x1.74m; base-gz=+0.30m
+lo3,s03f45,p7,Cyclist,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=224; dist=13.7m; lwh=1.99x0.72x1.76m; base-gz=+0.04m
+lo3,s04f59,p4,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=2498; dist=7.7m; lwh=4.55x1.91x1.75m; base-gz=+0.04m
+lo3,s04f59,p5,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=3314; dist=7.0m; lwh=4.59x1.97x1.57m; base-gz=+0.25m
+lo3,s04f59,p6,Cyclist,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=47; dist=34.1m; lwh=2.60x0.82x1.54m; base-gz=+0.02m
+lo3,s04f59,p8,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=338; dist=23.2m; lwh=4.51x1.74x1.44m; base-gz=+0.10m
+lo3,s05f12,p2,Pedestrian,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=37; dist=30.0m; lwh=0.84x0.66x1.79m; base-gz=+0.01m
+lo3,s05f12,p4,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=958; dist=15.6m; lwh=4.43x1.74x1.46m; base-gz=+0.18m
+lo3,s05f12,p6,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=67; dist=47.5m; lwh=4.56x1.82x1.54m; base-gz=-0.03m
+lo3,s05f12,p14,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=49; dist=47.9m; lwh=3.47x1.60x1.60m; base-gz=+0.26m
+lo3,s05f24,p3,Car,dafe473a2a2772a08c345b26af22b766b612610f4af5933409fec683a150ff86,P4,OK,,pts=370; dist=24.1m; lwh=4.69x1.74x1.50m; base-gz=+0.15m
+lo4,s02f06,p13,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=221; dist=17.2m; lwh=3.52x1.57x1.31m; base-gz=+0.03m
+lo4,s03f52,p1,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=14; dist=31.9m; lwh=3.31x1.63x1.57m; base-gz=+0.07m
+lo4,s03f52,p4,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,E2,chinh,pts=583; dist=11.0m; lwh=4.20x1.91x1.44m; base-gz=-0.80m
+lo4,s03f52,p5,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=992; dist=9.3m; lwh=3.88x2.16x1.48m; base-gz=+0.08m
+lo4,s04f07,p12,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,E3,chinh,pts=39; dist=31.5m; lwh=2.86x1.38x1.33m; base-gz=+0.43m
+lo4,s04f07,p15,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=153; dist=31.0m; lwh=3.77x1.80x1.50m; base-gz=+0.15m
+lo4,s04f27,p6,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=2484; dist=6.4m; lwh=4.62x1.70x1.48m; base-gz=+0.08m
+lo4,s04f27,p14,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=66; dist=42.4m; lwh=3.63x1.58x1.33m; base-gz=+0.15m
+lo4,s05f09,p10,Car,8edbe0ad80ebe269ebed051560390e1d1e8b61aa40c8d4db2fe2b2c2f145903d,P4,OK,,pts=1192; dist=12.7m; lwh=4.59x1.85x1.49m; base-gz=+0.08m
+lo5,s01f18,p22,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,nhe,pts=24; dist=39.7m; lwh=3.76x1.64x1.48m; base-gz=-0.39m
+lo5,s01f40,p30,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,pts=72; dist=32.3m; lwh=1.99x0.72x1.73m; base-gz=-0.19m
+lo5,s02f33,p6,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,chinh,pts=36; dist=43.6m; lwh=1.90x0.79x1.88m; base-gz=+1.08m
+lo5,s02f33,p12,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,nhe,pts=137; dist=30.0m; lwh=3.91x1.76x1.59m; base-gz=+0.33m
+lo5,s02f33,p22,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,E2,chinh,pts=88; dist=21.3m; lwh=1.77x0.63x1.78m; base-gz=+1.29m
+lo5,s02f33,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,pts=195; dist=25.6m; lwh=4.40x1.84x1.58m; base-gz=+0.16m
+lo5,s04f13,p18,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,pts=119; dist=30.8m; lwh=4.47x1.81x1.53m; base-gz=+0.11m
+lo5,s04f58,p7,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,pts=78; dist=21.5m; lwh=1.98x0.69x1.75m; base-gz=+0.04m
+lo5,s05f19,p15,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,pts=378; dist=20.7m; lwh=3.58x1.67x1.49m; base-gz=-0.20m
+lo5,s05f19,p34,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P4,OK,,pts=100; dist=12.5m; lwh=4.37x1.93x1.64m; base-gz=+0.09m
+lo6,s01f43,p2,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=474; dist=18.6m; lwh=4.32x1.77x1.55m; base-gz=-0.01m
+lo6,s01f43,p6,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=1595; dist=8.1m; lwh=4.32x1.75x1.45m; base-gz=+0.04m
+lo6,s01f43,p12,Cyclist,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,E2,nhe,pts=67; dist=22.4m; lwh=1.68x0.77x1.60m; base-gz=+0.41m
+lo6,s01f43,p21,Cyclist,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=16; dist=41.1m; lwh=1.63x0.62x1.68m
+lo6,s01f56,p6,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=26; dist=20.9m; lwh=3.92x1.66x1.46m; base-gz=-0.02m
+lo6,s03f57,p2,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=88; dist=37.3m; lwh=4.52x1.89x1.62m; base-gz=-0.03m
+lo6,s03f57,p6,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,E2,chinh,pts=1235; dist=6.7m; lwh=4.38x1.91x1.43m; base-gz=+0.60m
+lo6,s03f57,p11,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=30; dist=28.7m; lwh=3.54x1.57x1.40m
+lo6,s04f47,p5,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=161; dist=27.4m; lwh=4.06x1.66x1.55m; base-gz=-0.02m
+lo6,s05f41,p5,Car,6884cb1c52ee0b4a8216db64e5d38c39d7c8cc3f6abfdfc5793bac50246a6d7e,P1,OK,,pts=2850; dist=6.4m; lwh=4.42x1.73x1.53m; base-gz=+0.06m

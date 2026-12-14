@@ -1,0 +1,81 @@
+{
+  "group": "36",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "manual_cvat": "219 -> 94 boxes (hạ z, chỉnh tâm (x,y), xóa box ma, thêm 3 Bus, 1 Truck, Ped)"
+      },
+      "evidence": "prelabel lệch điểm (+44,6% điểm khi dịch dx=-0,4, dy=+0,3) và Cyclist base -1,183 m (n=69); sau sửa Car -1,781 m (n=66), Cyc -1,681 m (n=11), QC 0/8 lỗi chính",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 5,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "manual_cvat": "145 -> 143 boxes (xóa box ego s05f28:p26, kéo dài Bus s05f28:p9, thêm 8 box)"
+      },
+      "evidence": "batch_report.json báo L-NONE; chỉ có lỗi lẻ E1/E3/E4/E6; QC sau sửa 1/12 lỗi chính (8,3%, E2)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 6,
+      "final_file": "lo2_fixed.json"
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Car,Cyclist",
+      "fix": {
+        "manual_cvat": "183 -> 76 boxes (xoay lại 9 box ngược hướng, xóa 7 box ego & box ma, sửa 6 box sai class)"
+      },
+      "evidence": "batch_report.json báo L-YAW 7/17 cặp Cyclist-Car ngược hướng (41,2%); sau sửa gỡ sạch L-YAW, Car -1,741 m (n=55), QC 0/11 lỗi chính",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 7,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "manual_cvat": "170 -> 84 boxes (xóa ego & box ma, chỉnh kích thước một phần từ 0,0 -> 0,274)"
+      },
+      "evidence": "prelabel 0/135 Car trong Bảng 4.3; sau sửa vẫn còn L-SIZE với inside_ratio_car=0,274 (32/73 Car l<3,8 m), QC 2/9 lỗi chính (E2, E3)",
+      "verdict": "Rework",
+      "root_cause": "quy trình",
+      "opened": 4,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Car đạt 69,1% (n=123), Cyclist 93,9% (n=49), best_dx=dy=dz=0; cờ L-SIZE chỉ do mẫu nhỏ Pedestrian (n=10); soi 3 box (2 Ped E3, 1 Car OK); QC 2/10 lỗi chính (20%)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "manual_cvat": "192 -> 89 boxes (hạ cao độ z, xóa 123 box ma, sửa 60 box, thêm 16 box)"
+      },
+      "evidence": "prelabel lệch z +0,51..+0,67 m (Car -1,23, Cyc -0,89, Ped -0,852 m); sau sửa L-NONE, Car -1,78 m, cost 82,9 vs 85, QC 1/10 lỗi chính (10%)",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 4,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

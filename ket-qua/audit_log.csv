@@ -25,3 +25,6 @@ lo6,s01f43,p3,Car,2,P1,Y,E2,nang,lot,Y,"pp_id 919; xac nhan loi ca lo L-Z (z=-0.
 lo6,s01f43,p5,Cyclist,2,P1,Y,E1,nang,lot,Y,"pp_id 487; xac nhan sai huong/vi tri va do cao (yaw 3.11 -> 0.09, z -0.21 -> -0.52); da xoa 123 box ma, sua 60 va them 16 box (192 -> 89)"
 lo6,s01f43,p8,Car,3,P2,Y,OK,,lot,Y,"Xac minh vong 3 tren lo6_fixed.json (khop fix_log.csv: s01f43 p8 doi chieu point cloud); het co L-Z va L-SIZE"
 lo6,s01f43,p14,Car,3,P2,Y,OK,,lot,Y,"Xac minh vong 3 tren lo6_fixed.json (khop fix_log.csv: s01f43 p14 doi chieu point cloud); batch_report_sau_sua.json bao L-NONE"
+lo5,s01f18,p21,Pedestrian,2,P4,Y,E3,chinh,box,N,"pp_id 487; 122 points; lwh 1.17x0.87x1.86 m (dai > 0.90 m Bang 4.3); lech nho, giu pre-label goc"
+lo5,s02f33,p4,Pedestrian,2,P4,Y,E3,chinh,box,N,"pp_id 611; 13 points; lwh 1.43x0.66x1.81 m (dai > 0.90 m Bang 4.3); xac nhan co L-SIZE chi do mau nho Ped n=10"
+lo5,s01f18,p4,Car,3,P1,Y,OK,,lot,N,"pp_id 578; 970 points; lwh 4.42x1.78x1.44 m; base -1.60 vs ground -1.74 m; xac minh lo5 khong hong he thong"
